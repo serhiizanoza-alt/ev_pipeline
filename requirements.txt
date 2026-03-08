@@ -1,0 +1,18 @@
+# EV Pricing Pipeline — Python dependencies
+# Install with:  pip install -r requirements.txt
+# Tested on Python 3.10+
+
+# Data handling
+pandas>=2.0.0
+pyarrow>=14.0.0
+openpyxl>=3.1.0          # Excel (.xlsx) reading
+
+# Geospatial
+numpy>=1.24.0
+
+# HTTP + retry
+requests>=2.31.0
+tenacity>=8.2.0
+
+# Progress bar
+tqdm>=4.66.0
